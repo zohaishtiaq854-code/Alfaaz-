@@ -1,0 +1,52 @@
+[
+ {
+  "test": "Request is sent only after confirmation, and can be cancelled",
+  "pass": true,
+  "detail": "before=0, after Correct=1, after cancel=0"
+ },
+ {
+  "test": "\"Not what I meant\" sends nothing and offers alternatives or teaching",
+  "pass": true,
+  "detail": "What does \u201ctv tv\u201d mean? / Speak or type the meaning, then press Send. / Ca"
+ },
+ {
+  "test": "No response within 30 s sends nothing",
+  "pass": true,
+  "detail": "waited 31 s"
+ },
+ {
+  "test": "Second occurrence of an unknown phrase triggers an offer to learn it",
+  "pass": true,
+  "detail": "You have said \u201ckhirki kholo\u201d before. Shall I learn what it means? / \ud83d\udd01 Try again / \ud83e\udde0 "
+ },
+ {
+  "test": "With help requests switched off, a confirmed request is not sent",
+  "pass": true,
+  "detail": "I want water / \u2139 Not sent: help requests are switched off in My Controls / \ud83d\udce3 Tell my"
+ },
+ {
+  "test": "Caregiver suggestion is pending and unused until the patient approves it",
+  "pass": true,
+  "detail": "before: pending/unk; after approval: approved/ok"
+ },
+ {
+  "test": "Conflicting suggestion is flagged and the patient can keep their own meaning",
+  "pass": true,
+  "detail": "status=conflict; meaning after \"Keep mine\"=\"I want water\""
+ },
+ {
+  "test": "With suggestions switched off, caregivers cannot suggest words",
+  "pass": true,
+  "detail": "suggestion input present=False"
+ },
+ {
+  "test": "With vocabulary sharing off, caregivers cannot see the words",
+  "pass": true,
+  "detail": "\"wawa\" visible=False"
+ },
+ {
+  "test": "Undo restores the vocabulary after a change",
+  "pass": true,
+  "detail": "5 -> 6 -> 5 entries"
+ }
+]

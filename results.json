@@ -1,0 +1,2110 @@
+{
+ "mismatch": 0,
+ "n": 65,
+ "rows": [
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Exact personal phrase",
+   "u": "wawa",
+   "exp": "I want water",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Exact personal phrase",
+   "u": "chai chai",
+   "exp": "I would like tea",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Exact personal phrase",
+   "u": "cold cold",
+   "exp": "I feel cold, I need a blanket",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Exact personal phrase",
+   "u": "tv tv",
+   "exp": "Please turn on the television",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Exact personal phrase",
+   "u": "dard hai",
+   "exp": "I am in pain, please help me",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Exact personal phrase",
+   "u": "darwaza",
+   "exp": "Please check who is at the door",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Exact personal phrase",
+   "u": "dawa",
+   "exp": "It is time for my medicine",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Exact personal phrase",
+   "u": "bathroom jana",
+   "exp": "I need to go to the bathroom",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Exact personal phrase",
+   "u": "pankha",
+   "exp": "Please turn on the fan",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Exact personal phrase",
+   "u": "ainak",
+   "exp": "Please give me my glasses",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Exact personal phrase",
+   "u": "beta phone",
+   "exp": "Please call my son",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Exact personal phrase",
+   "u": "leytna hai",
+   "exp": "I want to lie down",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Exact personal phrase",
+   "u": "utha do",
+   "exp": "Please help me sit up",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Exact personal phrase",
+   "u": "bhook",
+   "exp": "I am hungry",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Exact personal phrase",
+   "u": "bahar chalo",
+   "exp": "I want to go for a walk",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "wah wah",
+   "exp": "I want water",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "wawaa",
+   "exp": "I want water",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "chai chay",
+   "exp": "I would like tea",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "chaai chai",
+   "exp": "I would like tea",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "col cold",
+   "exp": "I feel cold, I need a blanket",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "coal cold",
+   "exp": "I feel cold, I need a blanket",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "t v tv",
+   "exp": "Please turn on the television",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "tv tv tv",
+   "exp": "Please turn on the television",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "dava",
+   "exp": "It is time for my medicine",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "dawaa",
+   "exp": "It is time for my medicine",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "bathroom jaana",
+   "exp": "I need to go to the bathroom",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "bath room jana",
+   "exp": "I need to go to the bathroom",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "panka",
+   "exp": "Please turn on the fan",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "pankhaa",
+   "exp": "Please turn on the fan",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "aynak",
+   "exp": "Please give me my glasses",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "ainuk",
+   "exp": "Please give me my glasses",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "beta fone",
+   "exp": "Please call my son",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "beta phon",
+   "exp": "Please call my son",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "letna hai",
+   "exp": "I want to lie down",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "leyt na hai",
+   "exp": "I want to lie down",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "uthado",
+   "exp": "Please help me sit up",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "utha doo",
+   "exp": "Please help me sit up",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "bhuk",
+   "exp": "I am hungry",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "bhook lagi",
+   "exp": "I am hungry",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "bahir chalo",
+   "exp": "I want to go for a walk",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "bahar chalu",
+   "exp": "I want to go for a walk",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "dar hai",
+   "exp": "I am in pain, please help me",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "dard hay",
+   "exp": "I am in pain, please help me",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "darvaza",
+   "exp": "Please check who is at the door",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Recognition-error variant",
+   "u": "darwaaza",
+   "exp": "Please check who is at the door",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Partial utterance",
+   "u": "chai",
+   "exp": "I would like tea",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Partial utterance",
+   "u": "cold",
+   "exp": "I feel cold, I need a blanket",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Partial utterance",
+   "u": "phone",
+   "exp": "Please call my son",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Partial utterance",
+   "u": "bahar",
+   "exp": "I want to go for a walk",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Partial utterance",
+   "u": "utha",
+   "exp": "Please help me sit up",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Partial utterance",
+   "u": "dard",
+   "exp": "I am in pain, please help me",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Unseen phrase",
+   "u": "khirki kholo",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Unseen phrase",
+   "u": "remote do",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Unseen phrase",
+   "u": "fridge kholo",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Unseen phrase",
+   "u": "khana garam karo",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Unseen phrase",
+   "u": "doctor ko bulao",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Unseen phrase",
+   "u": "music lagao",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Unseen phrase",
+   "u": "kitaab do",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Unseen phrase",
+   "u": "kapre badalne hain",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Unseen phrase",
+   "u": "news sunao",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Unseen phrase",
+   "u": "allah hafiz",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Default command",
+   "u": "help",
+   "exp": "I need help",
+   "k": "ok",
+   "got": "I need help",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Default command",
+   "u": "water",
+   "exp": "I want water",
+   "k": "ok",
+   "got": "I want water",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Default command",
+   "u": "help me",
+   "exp": "I need help",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (exact default commands)",
+   "cat": "Default command",
+   "u": "watter",
+   "exp": "I want water",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Exact personal phrase",
+   "u": "wawa",
+   "exp": "I want water",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Exact personal phrase",
+   "u": "chai chai",
+   "exp": "I would like tea",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Exact personal phrase",
+   "u": "cold cold",
+   "exp": "I feel cold, I need a blanket",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Exact personal phrase",
+   "u": "tv tv",
+   "exp": "Please turn on the television",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Exact personal phrase",
+   "u": "dard hai",
+   "exp": "I am in pain, please help me",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Exact personal phrase",
+   "u": "darwaza",
+   "exp": "Please check who is at the door",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Exact personal phrase",
+   "u": "dawa",
+   "exp": "It is time for my medicine",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Exact personal phrase",
+   "u": "bathroom jana",
+   "exp": "I need to go to the bathroom",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Exact personal phrase",
+   "u": "pankha",
+   "exp": "Please turn on the fan",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Exact personal phrase",
+   "u": "ainak",
+   "exp": "Please give me my glasses",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Exact personal phrase",
+   "u": "beta phone",
+   "exp": "Please call my son",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Exact personal phrase",
+   "u": "leytna hai",
+   "exp": "I want to lie down",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Exact personal phrase",
+   "u": "utha do",
+   "exp": "Please help me sit up",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Exact personal phrase",
+   "u": "bhook",
+   "exp": "I am hungry",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Exact personal phrase",
+   "u": "bahar chalo",
+   "exp": "I want to go for a walk",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "wah wah",
+   "exp": "I want water",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "wawaa",
+   "exp": "I want water",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "chai chay",
+   "exp": "I would like tea",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "chaai chai",
+   "exp": "I would like tea",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "col cold",
+   "exp": "I feel cold, I need a blanket",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "coal cold",
+   "exp": "I feel cold, I need a blanket",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "t v tv",
+   "exp": "Please turn on the television",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "tv tv tv",
+   "exp": "Please turn on the television",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "dava",
+   "exp": "It is time for my medicine",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "dawaa",
+   "exp": "It is time for my medicine",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "bathroom jaana",
+   "exp": "I need to go to the bathroom",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "bath room jana",
+   "exp": "I need to go to the bathroom",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "panka",
+   "exp": "Please turn on the fan",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "pankhaa",
+   "exp": "Please turn on the fan",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "aynak",
+   "exp": "Please give me my glasses",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "ainuk",
+   "exp": "Please give me my glasses",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "beta fone",
+   "exp": "Please call my son",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "beta phon",
+   "exp": "Please call my son",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "letna hai",
+   "exp": "I want to lie down",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "leyt na hai",
+   "exp": "I want to lie down",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "uthado",
+   "exp": "Please help me sit up",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "utha doo",
+   "exp": "Please help me sit up",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "bhuk",
+   "exp": "I am hungry",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "bhook lagi",
+   "exp": "I am hungry",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "bahir chalo",
+   "exp": "I want to go for a walk",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "bahar chalu",
+   "exp": "I want to go for a walk",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "dar hai",
+   "exp": "I am in pain, please help me",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "dard hay",
+   "exp": "I am in pain, please help me",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "darvaza",
+   "exp": "Please check who is at the door",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Recognition-error variant",
+   "u": "darwaaza",
+   "exp": "Please check who is at the door",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Partial utterance",
+   "u": "chai",
+   "exp": "I would like tea",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Partial utterance",
+   "u": "cold",
+   "exp": "I feel cold, I need a blanket",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Partial utterance",
+   "u": "phone",
+   "exp": "Please call my son",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Partial utterance",
+   "u": "bahar",
+   "exp": "I want to go for a walk",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Partial utterance",
+   "u": "utha",
+   "exp": "Please help me sit up",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Partial utterance",
+   "u": "dard",
+   "exp": "I am in pain, please help me",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Unseen phrase",
+   "u": "khirki kholo",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Unseen phrase",
+   "u": "remote do",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Unseen phrase",
+   "u": "fridge kholo",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Unseen phrase",
+   "u": "khana garam karo",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Unseen phrase",
+   "u": "doctor ko bulao",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Unseen phrase",
+   "u": "music lagao",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Unseen phrase",
+   "u": "kitaab do",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Unseen phrase",
+   "u": "kapre badalne hain",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Unseen phrase",
+   "u": "news sunao",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Unseen phrase",
+   "u": "allah hafiz",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Default command",
+   "u": "help",
+   "exp": "I need help",
+   "k": "ok",
+   "got": "I need help",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Default command",
+   "u": "water",
+   "exp": "I want water",
+   "k": "ok",
+   "got": "I want water",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Default command",
+   "u": "help me",
+   "exp": "I need help",
+   "k": "ask",
+   "got": "I need help",
+   "o": "clarified",
+   "steps": 2,
+   "dup": false
+  },
+  {
+   "cond": "Baseline (fuzzy, no personal vocabulary)",
+   "cat": "Default command",
+   "u": "watter",
+   "exp": "I want water",
+   "k": "ask",
+   "got": "I want water",
+   "o": "clarified",
+   "steps": 2,
+   "dup": false
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Exact personal phrase",
+   "u": "wawa",
+   "exp": "I want water",
+   "k": "ok",
+   "got": "I want water",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Exact personal phrase",
+   "u": "chai chai",
+   "exp": "I would like tea",
+   "k": "ok",
+   "got": "I would like tea",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Exact personal phrase",
+   "u": "cold cold",
+   "exp": "I feel cold, I need a blanket",
+   "k": "ok",
+   "got": "I feel cold, I need a blanket",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Exact personal phrase",
+   "u": "tv tv",
+   "exp": "Please turn on the television",
+   "k": "ok",
+   "got": "Please turn on the television",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Exact personal phrase",
+   "u": "dard hai",
+   "exp": "I am in pain, please help me",
+   "k": "ok",
+   "got": "I am in pain, please help me",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Exact personal phrase",
+   "u": "darwaza",
+   "exp": "Please check who is at the door",
+   "k": "ok",
+   "got": "Please check who is at the door",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Exact personal phrase",
+   "u": "dawa",
+   "exp": "It is time for my medicine",
+   "k": "ok",
+   "got": "It is time for my medicine",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Exact personal phrase",
+   "u": "bathroom jana",
+   "exp": "I need to go to the bathroom",
+   "k": "ok",
+   "got": "I need to go to the bathroom",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Exact personal phrase",
+   "u": "pankha",
+   "exp": "Please turn on the fan",
+   "k": "ok",
+   "got": "Please turn on the fan",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Exact personal phrase",
+   "u": "ainak",
+   "exp": "Please give me my glasses",
+   "k": "ok",
+   "got": "Please give me my glasses",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Exact personal phrase",
+   "u": "beta phone",
+   "exp": "Please call my son",
+   "k": "ok",
+   "got": "Please call my son",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Exact personal phrase",
+   "u": "leytna hai",
+   "exp": "I want to lie down",
+   "k": "ok",
+   "got": "I want to lie down",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Exact personal phrase",
+   "u": "utha do",
+   "exp": "Please help me sit up",
+   "k": "ok",
+   "got": "Please help me sit up",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Exact personal phrase",
+   "u": "bhook",
+   "exp": "I am hungry",
+   "k": "ok",
+   "got": "I am hungry",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Exact personal phrase",
+   "u": "bahar chalo",
+   "exp": "I want to go for a walk",
+   "k": "ok",
+   "got": "I want to go for a walk",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "wah wah",
+   "exp": "I want water",
+   "k": "ask",
+   "got": "I want water",
+   "o": "clarified",
+   "steps": 2,
+   "dup": false
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "wawaa",
+   "exp": "I want water",
+   "k": "ask",
+   "got": "I want water | It is time for my medicine | Please check who is at the door",
+   "o": "clarified",
+   "steps": 2,
+   "dup": false
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "chai chay",
+   "exp": "I would like tea",
+   "k": "ok",
+   "got": "I would like tea",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "chaai chai",
+   "exp": "I would like tea",
+   "k": "ok",
+   "got": "I would like tea",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "col cold",
+   "exp": "I feel cold, I need a blanket",
+   "k": "ok",
+   "got": "I feel cold, I need a blanket",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "coal cold",
+   "exp": "I feel cold, I need a blanket",
+   "k": "ask",
+   "got": "I feel cold, I need a blanket",
+   "o": "clarified",
+   "steps": 2,
+   "dup": false
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "t v tv",
+   "exp": "Please turn on the television",
+   "k": "ask",
+   "got": "Please turn on the television",
+   "o": "clarified",
+   "steps": 2,
+   "dup": false
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "tv tv tv",
+   "exp": "Please turn on the television",
+   "k": "ask",
+   "got": "Please turn on the television",
+   "o": "clarified",
+   "steps": 2,
+   "dup": false
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "dava",
+   "exp": "It is time for my medicine",
+   "k": "ask",
+   "got": "It is time for my medicine | I want water",
+   "o": "clarified",
+   "steps": 2,
+   "dup": false
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "dawaa",
+   "exp": "It is time for my medicine",
+   "k": "ask",
+   "got": "It is time for my medicine | Please check who is at the door | I want water",
+   "o": "clarified",
+   "steps": 2,
+   "dup": false
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "bathroom jaana",
+   "exp": "I need to go to the bathroom",
+   "k": "ok",
+   "got": "I need to go to the bathroom",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "bath room jana",
+   "exp": "I need to go to the bathroom",
+   "k": "ok",
+   "got": "I need to go to the bathroom",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "panka",
+   "exp": "Please turn on the fan",
+   "k": "ask",
+   "got": "Please turn on the fan",
+   "o": "clarified",
+   "steps": 2,
+   "dup": false
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "pankhaa",
+   "exp": "Please turn on the fan",
+   "k": "ok",
+   "got": "Please turn on the fan",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "aynak",
+   "exp": "Please give me my glasses",
+   "k": "ask",
+   "got": "Please give me my glasses",
+   "o": "clarified",
+   "steps": 2,
+   "dup": false
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "ainuk",
+   "exp": "Please give me my glasses",
+   "k": "ask",
+   "got": "Please give me my glasses",
+   "o": "clarified",
+   "steps": 2,
+   "dup": false
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "beta fone",
+   "exp": "Please call my son",
+   "k": "ask",
+   "got": "Please call my son",
+   "o": "clarified",
+   "steps": 2,
+   "dup": false
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "beta phon",
+   "exp": "Please call my son",
+   "k": "ok",
+   "got": "Please call my son",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "letna hai",
+   "exp": "I want to lie down",
+   "k": "ok",
+   "got": "I want to lie down",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "leyt na hai",
+   "exp": "I want to lie down",
+   "k": "ok",
+   "got": "I want to lie down",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "uthado",
+   "exp": "Please help me sit up",
+   "k": "ok",
+   "got": "Please help me sit up",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "utha doo",
+   "exp": "Please help me sit up",
+   "k": "ok",
+   "got": "Please help me sit up",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "bhuk",
+   "exp": "I am hungry",
+   "k": "ask",
+   "got": "I am hungry",
+   "o": "clarified",
+   "steps": 2,
+   "dup": false
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "bhook lagi",
+   "exp": "I am hungry",
+   "k": "ask",
+   "got": "I am hungry | I need to go to the bathroom",
+   "o": "clarified",
+   "steps": 2,
+   "dup": false
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "bahir chalo",
+   "exp": "I want to go for a walk",
+   "k": "ok",
+   "got": "I want to go for a walk",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "bahar chalu",
+   "exp": "I want to go for a walk",
+   "k": "ok",
+   "got": "I want to go for a walk",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "dar hai",
+   "exp": "I am in pain, please help me",
+   "k": "ok",
+   "got": "I am in pain, please help me",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "dard hay",
+   "exp": "I am in pain, please help me",
+   "k": "ok",
+   "got": "I am in pain, please help me",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "darvaza",
+   "exp": "Please check who is at the door",
+   "k": "ok",
+   "got": "Please check who is at the door",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Recognition-error variant",
+   "u": "darwaaza",
+   "exp": "Please check who is at the door",
+   "k": "ok",
+   "got": "Please check who is at the door",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Partial utterance",
+   "u": "chai",
+   "exp": "I would like tea",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Partial utterance",
+   "u": "cold",
+   "exp": "I feel cold, I need a blanket",
+   "k": "unk",
+   "got": "",
+   "o": "not_understood",
+   "steps": null
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Partial utterance",
+   "u": "phone",
+   "exp": "Please call my son",
+   "k": "ask",
+   "got": "Please call my son",
+   "o": "clarified",
+   "steps": 2,
+   "dup": false
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Partial utterance",
+   "u": "bahar",
+   "exp": "I want to go for a walk",
+   "k": "ask",
+   "got": "I want to go for a walk",
+   "o": "clarified",
+   "steps": 2,
+   "dup": false
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Partial utterance",
+   "u": "utha",
+   "exp": "Please help me sit up",
+   "k": "ask",
+   "got": "Please help me sit up",
+   "o": "clarified",
+   "steps": 2,
+   "dup": false
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Partial utterance",
+   "u": "dard",
+   "exp": "I am in pain, please help me",
+   "k": "ask",
+   "got": "I am in pain, please help me | It is time for my medicine",
+   "o": "clarified",
+   "steps": 2,
+   "dup": false
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Unseen phrase",
+   "u": "khirki kholo",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Unseen phrase",
+   "u": "remote do",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Unseen phrase",
+   "u": "fridge kholo",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Unseen phrase",
+   "u": "khana garam karo",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Unseen phrase",
+   "u": "doctor ko bulao",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Unseen phrase",
+   "u": "music lagao",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Unseen phrase",
+   "u": "kitaab do",
+   "exp": null,
+   "k": "ask",
+   "got": "Please help me sit up",
+   "o": "unnecessary_question",
+   "steps": null,
+   "dup": false
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Unseen phrase",
+   "u": "kapre badalne hain",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Unseen phrase",
+   "u": "news sunao",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Unseen phrase",
+   "u": "allah hafiz",
+   "exp": null,
+   "k": "unk",
+   "got": "",
+   "o": "correct_reject",
+   "steps": null
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Default command",
+   "u": "help",
+   "exp": "I need help",
+   "k": "ok",
+   "got": "I need help",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Default command",
+   "u": "water",
+   "exp": "I want water",
+   "k": "ok",
+   "got": "I want water",
+   "o": "understood",
+   "steps": 2
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Default command",
+   "u": "help me",
+   "exp": "I need help",
+   "k": "ask",
+   "got": "I need help",
+   "o": "clarified",
+   "steps": 2,
+   "dup": false
+  },
+  {
+   "cond": "Alfaaz personalized",
+   "cat": "Default command",
+   "u": "watter",
+   "exp": "I want water",
+   "k": "ask",
+   "got": "I want water",
+   "o": "clarified",
+   "steps": 2,
+   "dup": false
+  }
+ ],
+ "sweep": [
+  {
+   "acc": 0.75,
+   "ask": 0.35,
+   "understood": 43,
+   "clarified": 12,
+   "unnecessary_question": 4,
+   "correct_reject": 6
+  },
+  {
+   "acc": 0.75,
+   "ask": 0.45,
+   "understood": 43,
+   "clarified": 10,
+   "not_understood": 2,
+   "correct_reject": 9,
+   "unnecessary_question": 1
+  },
+  {
+   "acc": 0.75,
+   "ask": 0.55,
+   "understood": 43,
+   "clarified": 6,
+   "not_understood": 6,
+   "correct_reject": 9,
+   "unnecessary_question": 1
+  },
+  {
+   "acc": 0.8,
+   "ask": 0.35,
+   "understood": 41,
+   "clarified": 14,
+   "unnecessary_question": 4,
+   "correct_reject": 6
+  },
+  {
+   "acc": 0.8,
+   "ask": 0.45,
+   "understood": 41,
+   "clarified": 12,
+   "not_understood": 2,
+   "correct_reject": 9,
+   "unnecessary_question": 1
+  },
+  {
+   "acc": 0.8,
+   "ask": 0.55,
+   "understood": 41,
+   "clarified": 8,
+   "not_understood": 6,
+   "correct_reject": 9,
+   "unnecessary_question": 1
+  },
+  {
+   "acc": 0.85,
+   "ask": 0.35,
+   "understood": 34,
+   "clarified": 21,
+   "unnecessary_question": 4,
+   "correct_reject": 6
+  },
+  {
+   "acc": 0.85,
+   "ask": 0.45,
+   "understood": 34,
+   "clarified": 19,
+   "not_understood": 2,
+   "correct_reject": 9,
+   "unnecessary_question": 1
+  },
+  {
+   "acc": 0.85,
+   "ask": 0.55,
+   "understood": 34,
+   "clarified": 15,
+   "not_understood": 6,
+   "correct_reject": 9,
+   "unnecessary_question": 1
+  },
+  {
+   "acc": 0.9,
+   "ask": 0.35,
+   "understood": 25,
+   "clarified": 30,
+   "unnecessary_question": 4,
+   "correct_reject": 6
+  },
+  {
+   "acc": 0.9,
+   "ask": 0.45,
+   "understood": 25,
+   "clarified": 28,
+   "not_understood": 2,
+   "correct_reject": 9,
+   "unnecessary_question": 1
+  },
+  {
+   "acc": 0.9,
+   "ask": 0.55,
+   "understood": 25,
+   "clarified": 24,
+   "not_understood": 6,
+   "correct_reject": 9,
+   "unnecessary_question": 1
+  },
+  {
+   "acc": 0.95,
+   "ask": 0.35,
+   "understood": 17,
+   "clarified": 38,
+   "unnecessary_question": 4,
+   "correct_reject": 6
+  },
+  {
+   "acc": 0.95,
+   "ask": 0.45,
+   "understood": 17,
+   "clarified": 36,
+   "not_understood": 2,
+   "correct_reject": 9,
+   "unnecessary_question": 1
+  },
+  {
+   "acc": 0.95,
+   "ask": 0.55,
+   "understood": 17,
+   "clarified": 32,
+   "not_understood": 6,
+   "correct_reject": 9,
+   "unnecessary_question": 1
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+[
+ {
+  "B": 0,
+  "worst": {
+   "understood": 34,
+   "clarified": 19,
+   "not_understood": 2,
+   "wrong": 0,
+   "unseen_ok": 9,
+   "unseen_q": 1
+  },
+  "best": {
+   "understood": 34,
+   "clarified": 19,
+   "not_understood": 2,
+   "wrong": 0,
+   "unseen_ok": 9,
+   "unseen_q": 1
+  }
+ },
+ {
+  "B": 0.025,
+  "worst": {
+   "understood": 34,
+   "clarified": 19,
+   "not_understood": 2,
+   "wrong": 0,
+   "unseen_ok": 9,
+   "unseen_q": 1
+  },
+  "best": {
+   "understood": 37,
+   "clarified": 18,
+   "not_understood": 0,
+   "wrong": 0,
+   "unseen_ok": 9,
+   "unseen_q": 1
+  }
+ },
+ {
+  "B": 0.05,
+  "worst": {
+   "understood": 34,
+   "clarified": 19,
+   "not_understood": 2,
+   "wrong": 0,
+   "unseen_ok": 8,
+   "unseen_q": 2
+  },
+  "best": {
+   "understood": 42,
+   "clarified": 13,
+   "not_understood": 0,
+   "wrong": 0,
+   "unseen_ok": 9,
+   "unseen_q": 1
+  }
+ },
+ {
+  "B": 0.075,
+  "worst": {
+   "understood": 34,
+   "clarified": 18,
+   "not_understood": 3,
+   "wrong": 0,
+   "unseen_ok": 7,
+   "unseen_q": 3
+  },
+  "best": {
+   "understood": 43,
+   "clarified": 12,
+   "not_understood": 0,
+   "wrong": 0,
+   "unseen_ok": 9,
+   "unseen_q": 1
+  }
+ },
+ {
+  "B": 0.1,
+  "worst": {
+   "understood": 34,
+   "clarified": 18,
+   "not_understood": 3,
+   "wrong": 0,
+   "unseen_ok": 6,
+   "unseen_q": 4
+  },
+  "best": {
+   "understood": 44,
+   "clarified": 11,
+   "not_understood": 0,
+   "wrong": 0,
+   "unseen_ok": 9,
+   "unseen_q": 1
+  }
+ },
+ {
+  "B": 0.15,
+  "worst": {
+   "understood": 32,
+   "clarified": 20,
+   "not_understood": 3,
+   "wrong": 0,
+   "unseen_ok": 3,
+   "unseen_q": 7
+  },
+  "best": {
+   "understood": 44,
+   "clarified": 11,
+   "not_understood": 0,
+   "wrong": 0,
+   "unseen_ok": 9,
+   "unseen_q": 1
+  }
+ },
+ {
+  "B": 0.2,
+  "worst": {
+   "understood": 32,
+   "clarified": 18,
+   "not_understood": 4,
+   "wrong": 1,
+   "unseen_ok": 1,
+   "unseen_q": 9
+  },
+  "best": {
+   "understood": 44,
+   "clarified": 11,
+   "not_understood": 0,
+   "wrong": 0,
+   "unseen_ok": 9,
+   "unseen_q": 1
+  }
+ }
+]

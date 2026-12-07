@@ -1,0 +1,457 @@
+[
+ {
+  "cat": "Exact",
+  "u": "wawa",
+  "A": "understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Exact",
+  "u": "chai chai",
+  "A": "understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Exact",
+  "u": "cold cold",
+  "A": "understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Exact",
+  "u": "tv tv",
+  "A": "understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Exact",
+  "u": "dard hai",
+  "A": "understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Exact",
+  "u": "darwaza",
+  "A": "understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Exact",
+  "u": "dawa",
+  "A": "understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Exact",
+  "u": "bathroom jana",
+  "A": "understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Exact",
+  "u": "pankha",
+  "A": "understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Exact",
+  "u": "ainak",
+  "A": "understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Exact",
+  "u": "beta phone",
+  "A": "understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Exact",
+  "u": "leytna hai",
+  "A": "understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Exact",
+  "u": "utha do",
+  "A": "understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Exact",
+  "u": "bhook",
+  "A": "understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Exact",
+  "u": "bahar chalo",
+  "A": "understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Variant",
+  "u": "wah wah",
+  "A": "not_understood",
+  "B": "not_understood",
+  "C": "clarified"
+ },
+ {
+  "cat": "Variant",
+  "u": "wawaa",
+  "A": "not_understood",
+  "B": "not_understood",
+  "C": "clarified"
+ },
+ {
+  "cat": "Variant",
+  "u": "chai chay",
+  "A": "not_understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Variant",
+  "u": "chaai chai",
+  "A": "not_understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Variant",
+  "u": "col cold",
+  "A": "not_understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Variant",
+  "u": "coal cold",
+  "A": "not_understood",
+  "B": "not_understood",
+  "C": "clarified"
+ },
+ {
+  "cat": "Variant",
+  "u": "t v tv",
+  "A": "not_understood",
+  "B": "not_understood",
+  "C": "clarified"
+ },
+ {
+  "cat": "Variant",
+  "u": "tv tv tv",
+  "A": "not_understood",
+  "B": "not_understood",
+  "C": "clarified"
+ },
+ {
+  "cat": "Variant",
+  "u": "dava",
+  "A": "not_understood",
+  "B": "not_understood",
+  "C": "clarified"
+ },
+ {
+  "cat": "Variant",
+  "u": "dawaa",
+  "A": "not_understood",
+  "B": "not_understood",
+  "C": "clarified"
+ },
+ {
+  "cat": "Variant",
+  "u": "bathroom jaana",
+  "A": "not_understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Variant",
+  "u": "bath room jana",
+  "A": "not_understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Variant",
+  "u": "panka",
+  "A": "not_understood",
+  "B": "not_understood",
+  "C": "clarified"
+ },
+ {
+  "cat": "Variant",
+  "u": "pankhaa",
+  "A": "not_understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Variant",
+  "u": "aynak",
+  "A": "not_understood",
+  "B": "not_understood",
+  "C": "clarified"
+ },
+ {
+  "cat": "Variant",
+  "u": "ainuk",
+  "A": "not_understood",
+  "B": "not_understood",
+  "C": "clarified"
+ },
+ {
+  "cat": "Variant",
+  "u": "beta fone",
+  "A": "not_understood",
+  "B": "not_understood",
+  "C": "clarified"
+ },
+ {
+  "cat": "Variant",
+  "u": "beta phon",
+  "A": "not_understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Variant",
+  "u": "letna hai",
+  "A": "not_understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Variant",
+  "u": "leyt na hai",
+  "A": "not_understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Variant",
+  "u": "uthado",
+  "A": "not_understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Variant",
+  "u": "utha doo",
+  "A": "not_understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Variant",
+  "u": "bhuk",
+  "A": "not_understood",
+  "B": "not_understood",
+  "C": "clarified"
+ },
+ {
+  "cat": "Variant",
+  "u": "bhook lagi",
+  "A": "not_understood",
+  "B": "not_understood",
+  "C": "clarified"
+ },
+ {
+  "cat": "Variant",
+  "u": "bahir chalo",
+  "A": "not_understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Variant",
+  "u": "bahar chalu",
+  "A": "not_understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Variant",
+  "u": "dar hai",
+  "A": "not_understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Variant",
+  "u": "dard hay",
+  "A": "not_understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Variant",
+  "u": "darvaza",
+  "A": "not_understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Variant",
+  "u": "darwaaza",
+  "A": "not_understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Partial",
+  "u": "chai",
+  "A": "not_understood",
+  "B": "not_understood",
+  "C": "not_understood"
+ },
+ {
+  "cat": "Partial",
+  "u": "cold",
+  "A": "not_understood",
+  "B": "not_understood",
+  "C": "not_understood"
+ },
+ {
+  "cat": "Partial",
+  "u": "phone",
+  "A": "not_understood",
+  "B": "not_understood",
+  "C": "clarified"
+ },
+ {
+  "cat": "Partial",
+  "u": "bahar",
+  "A": "not_understood",
+  "B": "not_understood",
+  "C": "clarified"
+ },
+ {
+  "cat": "Partial",
+  "u": "utha",
+  "A": "not_understood",
+  "B": "not_understood",
+  "C": "clarified"
+ },
+ {
+  "cat": "Partial",
+  "u": "dard",
+  "A": "not_understood",
+  "B": "not_understood",
+  "C": "clarified"
+ },
+ {
+  "cat": "Unseen",
+  "u": "khirki kholo",
+  "A": "correct_reject",
+  "B": "correct_reject",
+  "C": "correct_reject"
+ },
+ {
+  "cat": "Unseen",
+  "u": "remote do",
+  "A": "correct_reject",
+  "B": "correct_reject",
+  "C": "correct_reject"
+ },
+ {
+  "cat": "Unseen",
+  "u": "fridge kholo",
+  "A": "correct_reject",
+  "B": "correct_reject",
+  "C": "correct_reject"
+ },
+ {
+  "cat": "Unseen",
+  "u": "khana garam karo",
+  "A": "correct_reject",
+  "B": "correct_reject",
+  "C": "correct_reject"
+ },
+ {
+  "cat": "Unseen",
+  "u": "doctor ko bulao",
+  "A": "correct_reject",
+  "B": "correct_reject",
+  "C": "correct_reject"
+ },
+ {
+  "cat": "Unseen",
+  "u": "music lagao",
+  "A": "correct_reject",
+  "B": "correct_reject",
+  "C": "correct_reject"
+ },
+ {
+  "cat": "Unseen",
+  "u": "kitaab do",
+  "A": "correct_reject",
+  "B": "correct_reject",
+  "C": "unnecessary_question"
+ },
+ {
+  "cat": "Unseen",
+  "u": "kapre badalne hain",
+  "A": "correct_reject",
+  "B": "correct_reject",
+  "C": "correct_reject"
+ },
+ {
+  "cat": "Unseen",
+  "u": "news sunao",
+  "A": "correct_reject",
+  "B": "correct_reject",
+  "C": "correct_reject"
+ },
+ {
+  "cat": "Unseen",
+  "u": "allah hafiz",
+  "A": "correct_reject",
+  "B": "correct_reject",
+  "C": "correct_reject"
+ },
+ {
+  "cat": "Default",
+  "u": "help",
+  "A": "understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Default",
+  "u": "water",
+  "A": "understood",
+  "B": "understood",
+  "C": "understood"
+ },
+ {
+  "cat": "Default",
+  "u": "help me",
+  "A": "not_understood",
+  "B": "not_understood",
+  "C": "clarified"
+ },
+ {
+  "cat": "Default",
+  "u": "watter",
+  "A": "not_understood",
+  "B": "not_understood",
+  "C": "clarified"
+ }
+]

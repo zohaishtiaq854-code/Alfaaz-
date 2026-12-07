@@ -1,0 +1,114 @@
+{
+ "sweep": [
+  {
+   "mar": 0,
+   "acc": 0.55,
+   "understood": 45,
+   "wrong": 1,
+   "ex": "kitaab do\u2192Please help me sit up"
+  },
+  {
+   "mar": 0,
+   "acc": 0.6,
+   "understood": 43,
+   "wrong": 0,
+   "ex": ""
+  },
+  {
+   "mar": 0,
+   "acc": 0.65,
+   "understood": 41,
+   "wrong": 0,
+   "ex": ""
+  },
+  {
+   "mar": 0,
+   "acc": 0.7,
+   "understood": 41,
+   "wrong": 0,
+   "ex": ""
+  },
+  {
+   "mar": 0,
+   "acc": 0.75,
+   "understood": 41,
+   "wrong": 0,
+   "ex": ""
+  },
+  {
+   "mar": 0,
+   "acc": 0.85,
+   "understood": 32,
+   "wrong": 0,
+   "ex": ""
+  },
+  {
+   "mar": 0.1,
+   "acc": 0.55,
+   "understood": 44,
+   "wrong": 1,
+   "ex": "kitaab do\u2192Please help me sit up"
+  },
+  {
+   "mar": 0.1,
+   "acc": 0.6,
+   "understood": 42,
+   "wrong": 0,
+   "ex": ""
+  },
+  {
+   "mar": 0.1,
+   "acc": 0.65,
+   "understood": 40,
+   "wrong": 0,
+   "ex": ""
+  },
+  {
+   "mar": 0.1,
+   "acc": 0.7,
+   "understood": 40,
+   "wrong": 0,
+   "ex": ""
+  },
+  {
+   "mar": 0.1,
+   "acc": 0.75,
+   "understood": 40,
+   "wrong": 0,
+   "ex": ""
+  },
+  {
+   "mar": 0.1,
+   "acc": 0.85,
+   "understood": 32,
+   "wrong": 0,
+   "ex": ""
+  }
+ ],
+ "time": [
+  {
+   "u": "chai",
+   "tb": "e",
+   "k": "ask",
+   "got": "I would like tea"
+  },
+  {
+   "u": "chai",
+   "tb": "m",
+   "k": "unk",
+   "got": ""
+  },
+  {
+   "u": "cold",
+   "tb": "n",
+   "k": "ask",
+   "got": "I feel cold, I need a blanket"
+  },
+  {
+   "u": "cold",
+   "tb": "a",
+   "k": "unk",
+   "got": ""
+  }
+ ]
+}

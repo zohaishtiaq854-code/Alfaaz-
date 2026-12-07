@@ -1,0 +1,182 @@
+{
+ "vocab": [
+  [
+   "wawa",
+   "I want water"
+  ],
+  [
+   "chai chai",
+   "I would like tea"
+  ],
+  [
+   "cold cold",
+   "I feel cold, I need a blanket"
+  ],
+  [
+   "tv tv",
+   "Please turn on the television"
+  ],
+  [
+   "dard hai",
+   "I am in pain, please help me"
+  ],
+  [
+   "darwaza",
+   "Please check who is at the door"
+  ],
+  [
+   "dawa",
+   "It is time for my medicine"
+  ],
+  [
+   "bathroom jana",
+   "I need to go to the bathroom"
+  ],
+  [
+   "pankha",
+   "Please turn on the fan"
+  ],
+  [
+   "ainak",
+   "Please give me my glasses"
+  ],
+  [
+   "beta phone",
+   "Please call my son"
+  ],
+  [
+   "leytna hai",
+   "I want to lie down"
+  ],
+  [
+   "utha do",
+   "Please help me sit up"
+  ],
+  [
+   "bhook",
+   "I am hungry"
+  ],
+  [
+   "bahar chalo",
+   "I want to go for a walk"
+  ]
+ ],
+ "variants": {
+  "wawa": [
+   "wah wah",
+   "wawaa"
+  ],
+  "chai chai": [
+   "chai chay",
+   "chaai chai"
+  ],
+  "cold cold": [
+   "col cold",
+   "coal cold"
+  ],
+  "tv tv": [
+   "t v tv",
+   "tv tv tv"
+  ],
+  "dawa": [
+   "dava",
+   "dawaa"
+  ],
+  "bathroom jana": [
+   "bathroom jaana",
+   "bath room jana"
+  ],
+  "pankha": [
+   "panka",
+   "pankhaa"
+  ],
+  "ainak": [
+   "aynak",
+   "ainuk"
+  ],
+  "beta phone": [
+   "beta fone",
+   "beta phon"
+  ],
+  "leytna hai": [
+   "letna hai",
+   "leyt na hai"
+  ],
+  "utha do": [
+   "uthado",
+   "utha doo"
+  ],
+  "bhook": [
+   "bhuk",
+   "bhook lagi"
+  ],
+  "bahar chalo": [
+   "bahir chalo",
+   "bahar chalu"
+  ],
+  "dard hai": [
+   "dar hai",
+   "dard hay"
+  ],
+  "darwaza": [
+   "darvaza",
+   "darwaaza"
+  ]
+ },
+ "partial": [
+  [
+   "chai",
+   "chai chai"
+  ],
+  [
+   "cold",
+   "cold cold"
+  ],
+  [
+   "phone",
+   "beta phone"
+  ],
+  [
+   "bahar",
+   "bahar chalo"
+  ],
+  [
+   "utha",
+   "utha do"
+  ],
+  [
+   "dard",
+   "dard hai"
+  ]
+ ],
+ "unseen": [
+  "khirki kholo",
+  "remote do",
+  "fridge kholo",
+  "khana garam karo",
+  "doctor ko bulao",
+  "music lagao",
+  "kitaab do",
+  "kapre badalne hain",
+  "news sunao",
+  "allah hafiz"
+ ],
+ "defaults": [
+  [
+   "help",
+   "I need help"
+  ],
+  [
+   "water",
+   "I want water"
+  ],
+  [
+   "help me",
+   "I need help"
+  ],
+  [
+   "watter",
+   "I want water"
+  ]
+ ]
+}

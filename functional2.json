@@ -1,0 +1,27 @@
+[
+ {
+  "test": "SOS cancelled during the 5-second countdown sends nothing",
+  "pass": true,
+  "detail": "countdown showed 4; alerts 0 -> 0 after 6 s"
+ },
+ {
+  "test": "SOS left alone is sent only when the countdown ends",
+  "pass": true,
+  "detail": "alerts at 3 s=0, at 6.5 s=1"
+ },
+ {
+  "test": "One-button mode highlights options in turn and the switch selects the lit option",
+  "pass": true,
+  "detail": "highlight sequence ['❌ Not what I meant', '✅ Correct']; request sent after switch=1"
+ },
+ {
+  "test": "The space bar works as the single switch",
+  "pass": true,
+  "detail": "selected \"❌ Not what I meant\", sent=0"
+ },
+ {
+  "test": "Spoken output is triggered at rate 0.9 in the language of the mode",
+  "pass": true,
+  "detail": "English: {'t': 'I want water', 'lang': 'en-US', 'rate': 0.8999999761581421}; Roman Urdu: {'t': 'Mujhe pani chahiye', 'lang': 'ur-PK', 'rate': 0.8999999761581421}"
+ }
+]

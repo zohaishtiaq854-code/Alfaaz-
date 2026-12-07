@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alfaaz – real speech test</title>
+<style>
+  :root{--bg:#f3eee2;--card:#fcf9f1;--tx:#2b2a1f;--mut:#645f4c;--pri:#6b7a3a;--ok:#2f5d3a;--bad:#a33;--bd:#d9d2bd}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--tx);font:18px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  main{max-width:640px;margin:0 auto;padding:18px}
+  h1{font-size:1.4rem;margin:.2em 0}
+  .card{background:var(--card);border:2px solid var(--bd);border-radius:18px;padding:16px;margin:12px 0}
+  .mut{color:var(--mut);font-size:.92rem}
+  .phrase{font-size:2.2rem;font-weight:700;margin:.15em 0}
+  .style{display:inline-block;padding:4px 12px;border-radius:99px;background:#e7e0c9;font-weight:600}
+  button{font:inherit;border:2px solid var(--bd);border-radius:14px;padding:12px 16px;background:#fff;cursor:pointer;min-height:56px}
+  button.pri{background:var(--pri);border-color:var(--pri);color:#fffdf5;font-weight:700}
+  button.rec{width:100%;min-height:110px;font-size:1.5rem}
+  button.live{background:var(--bad);border-color:var(--bad)}
+  .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+  .row button{flex:1}
+  .bar{height:10px;background:#e7e0c9;border-radius:99px;overflow:hidden}
+  .bar i{display:block;height:100%;background:var(--pri)}
+  .heard{font-size:1.2rem;margin-top:8px}
+  table{border-collapse:collapse;width:100%;font-size:.85rem}
+  td,th{border-bottom:1px solid var(--bd);padding:4px;text-align:left;vertical-align:top}
+  .warn{background:#fbe9d9;border-color:#e0b48a}
+</style>
+</head>
+<body>
+<main>
+  <h1>Alfaaz – real speech test</h1>
+  <p class="mut">Say each phrase in the style shown. The browser's speech recognizer (the same one Alfaaz uses, en-US) writes down what it heard. Nothing is uploaded except to the recognizer; results stay in this browser until you download them.</p>
+  <div id="env" class="card warn" hidden></div>
+
+  <div class="card">
+    <div class="bar"><i id="prog" style="width:0"></i></div>
+    <p class="mut" id="count"></p>
+    <div><span class="style" id="style"></span></div>
+    <div class="phrase" id="phrase"></div>
+    <div class="mut" id="meaning"></div>
+    <p class="mut" id="tip"></p>
+    <button class="pri rec" id="rec">🎤 Tap and say it</button>
+    <div class="heard" id="heard"></div>
+    <div class="row">
+      <button id="back">◀ Back</button>
+      <button id="redo">↻ Say again</button>
+      <button id="next">Next ▶</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <button class="pri" id="dl">⬇ Download results (JSON)</button>
+      <button id="csv">⬇ CSV</button>
+    </div>
+    <div class="row"><button id="reset">Start over</button></div>
+    <p class="mut">Send the downloaded file to Claude to run it through Alfaaz.</p>
+    <table id="tbl"></table>
+  </div>
+</main>
+<script>
+const VOCAB=[['wawa','I want water'],['chai chai','I would like tea'],['cold cold','I feel cold, I need a blanket'],['tv tv','Please turn on the television'],['dard hai','I am in pain, please help me'],['darwaza','Please check who is at the door'],['dawa','It is time for my medicine'],['bathroom jana','I need to go to the bathroom'],['pankha','Please turn on the fan'],['ainak','Please give me my glasses'],['beta phone','Please call my son'],['leytna hai','I want to lie down'],['utha do','Please help me sit up'],['bhook','I am hungry'],['bahar chalo','I want to go for a walk']];
+const STYLES=[['normal','Normal','Speak normally, at your usual speed and volume.'],
+              ['slow','Slow','Speak slowly, stretching the words, with small pauses.'],
+              ['soft','Soft','Speak quietly, almost a whisper, as if your voice were weak.']];
+// order: all phrases in one style, then the next style
+const ITEMS=[];STYLES.forEach(s=>VOCAB.forEach(v=>ITEMS.push({phrase:v[0],meaning:v[1],style:s[0]})));
+const KEY='alfaaz_speechtest_v1';
+let R={};try{R=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){R={}}
+let i=0;try{i=+(localStorage.getItem(KEY+'_i')||0)}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(R));localStorage.setItem(KEY+'_i',i)}catch(e){}};
+const $=s=>document.querySelector(s), id=it=>it.style+'|'+it.phrase;
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+if(location.protocol==='file:'){$('#env').hidden=false;$('#env').textContent='This page is opened as a file. The microphone will not work here: open it from its https:// (GitHub Pages) link instead.'}
+else if(!SR){$('#env').hidden=false;$('#env').textContent='This browser has no speech recognition. Use Chrome or Edge (desktop/Android) or Safari (iPhone).'}
+let rec=null,live=false;
+function show(){
+  const it=ITEMS[i],st=STYLES.find(s=>s[0]==it.style),r=R[id(it)];
+  $('#prog').style.width=(Object.keys(R).length/ITEMS.length*100)+'%';
+  $('#count').textContent=`Item ${i+1} of ${ITEMS.length} · recorded ${Object.keys(R).length}`;
+  $('#style').textContent=st[1];$('#tip').textContent=st[2];
+  $('#phrase').textContent=it.phrase;$('#meaning').textContent='meaning: '+it.meaning;
+  $('#heard').innerHTML=r?(r.alts.length?`Heard: <b>“${esc(r.alts[0].t)}”</b>`+(r.alts.length>1?`<div class="mut">also: ${r.alts.slice(1).map(a=>'“'+esc(a.t)+'”').join(', ')}</div>`:''):'<b>Nothing recognised</b> ('+esc(r.err||'no result')+')'):'';
+  $('#rec').textContent=live?'⏺ Listening… tap to stop':'🎤 Tap and say it';$('#rec').classList.toggle('live',live);
+  table();save();
+}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function table(){
+  const rows=ITEMS.filter(it=>R[id(it)]).map(it=>{const r=R[id(it)];return `<tr><td>${it.style}</td><td>${esc(it.phrase)}</td><td>${r.alts.length?esc(r.alts[0].t):'<i>(nothing)</i>'}</td></tr>`});
+  $('#tbl').innerHTML=rows.length?'<tr><th>Style</th><th>Said</th><th>Recognised</th></tr>'+rows.join(''):'';
+}
+function start(){
+  if(!SR)return;
+  if(live&&rec){rec.stop();return}
+  const it=ITEMS[i];rec=new SR();rec.lang='en-US';rec.interimResults=false;rec.maxAlternatives=5;rec.continuous=false;
+  let got=false;
+  rec.onstart=()=>{live=true;show()};
+  rec.onresult=e=>{got=true;const res=e.results[0],alts=[];for(let k=0;k<res.length;k++)alts.push({t:res[k].transcript.trim(),c:res[k].confidence});
+    R[id(it)]={style:it.style,phrase:it.phrase,meaning:it.meaning,alts,time:new Date().toISOString(),ua:navigator.userAgent};save()};
+  rec.onerror=e=>{if(e.error==='not-allowed'||e.error==='service-not-allowed'){alert('Microphone blocked. Allow it in the address bar and try again.');return}
+    if(!got&&e.error!=='aborted')R[id(it)]={style:it.style,phrase:it.phrase,meaning:it.meaning,alts:[],err:e.error,time:new Date().toISOString(),ua:navigator.userAgent}};
+  rec.onend=()=>{live=false;if(!got&&!R[id(it)])R[id(it)]={style:it.style,phrase:it.phrase,meaning:it.meaning,alts:[],err:'no-speech',time:new Date().toISOString(),ua:navigator.userAgent};show()};
+  try{rec.start()}catch(e){}
+}
+$('#rec').onclick=start;
+$('#redo').onclick=()=>{delete R[id(ITEMS[i])];show();start()};
+$('#next').onclick=()=>{if(i<ITEMS.length-1)i++;show()};
+$('#back').onclick=()=>{if(i>0)i--;show()};
+function dl(name,text,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;a.click()}
+$('#dl').onclick=()=>dl('alfaaz_speech_test.json',JSON.stringify({created:new Date().toISOString(),recognizer:'Web Speech API, en-US',items:ITEMS.map(it=>R[id(it)]||{style:it.style,phrase:it.phrase,meaning:it.meaning,alts:null})},null,1),'application/json');
+$('#csv').onclick=()=>dl('alfaaz_speech_test.csv','style,phrase,recognised,alternatives\n'+ITEMS.map(it=>{const r=R[id(it)];const q=s=>'"'+String(s).replace(/"/g,'""')+'"';return [it.style,q(it.phrase),q(r&&r.alts.length?r.alts[0].t:''),q(r?r.alts.slice(1).map(a=>a.t).join(' | '):'')].join(',')}).join('\n'),'text/csv');
+$('#reset').onclick=()=>{if(confirm('Delete all recordings in this browser?')){R={};i=0;show()}};
+show();
+</script>
+</body>
+</html>
